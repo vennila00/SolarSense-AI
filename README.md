@@ -4,6 +4,6 @@
 2. Add the following:
    ```env
    PORT=5000
-   MONGO_URI=your_mongodb_atlas_connection_string
-   JWT_SECRET=your_jwt_secret
-   GEMINI_API_KEY=your_free_gemini_api_key_from_google_ai_studio
+   MONGO_URI=mongodb://vivegathangadurai_db_user:Vivega11@ac-ysqnaae-shard-00-00.j4gmtox.mongodb.net:27017,ac-ysqnaae-shard-00-01.j4gmtox.mongodb.net:27017,ac-ysqnaae-shard-00-02.j4gmtox.mongodb.net:27017/?ssl=true&replicaSet=atlas-rjmzdu-shard-0&authSource=admin
+JWT_SECRET=solarsense_secret_key_123
+GEMINI_API_KEY=AQ.Ab8RN6JnSHc52k6teg8tuQZylx7xeBteiOn1_O53C9WlOFYMGw
